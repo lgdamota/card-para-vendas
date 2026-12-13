@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 :root {
-  --background: #030712;
+  --background: #050D08;
   --foreground: #f8fafc;
   --app-gutter: clamp(0.75rem, 3.4vw, 2.5rem);
   --section-gap: clamp(2rem, 4.5vw, 3.5rem);
@@ -21,7 +21,7 @@
 
 html {
   min-height: 100%;
-  background: #030712;
+  background: #050D08;
   overflow-x: hidden;
   overflow-x: clip;
 }
@@ -36,10 +36,10 @@ body {
   background-image:
     radial-gradient(
       circle at 20% 10%,
-      rgba(0, 132, 255, 0.1),
+      rgba(102, 204, 0, 0.1),
       transparent 28rem
     ),
-    linear-gradient(135deg, #030712 0%, #07111f 52%, #02040a 100%);
+    linear-gradient(135deg, #050D08 0%, #07120B 52%, #030805 100%);
 }
 
 .app-shell {
@@ -59,8 +59,8 @@ a {
 }
 
 ::selection {
-  color: #020617;
-  background: #38bdf8;
+  color: #050D08;
+  background: #66CC00;
 }
 
 @media (prefers-reduced-motion: reduce) {

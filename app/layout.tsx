@@ -25,8 +25,8 @@ export const metadata: Metadata = {
     images: [
       {
         url: sellerData.motorcycleImage,
-        width: 1200,
-        height: 900,
+        width: 1086,
+        height: 720,
         alt: sellerData.slogan,
       },
     ],

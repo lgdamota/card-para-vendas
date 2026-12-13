@@ -29,7 +29,7 @@ export function LocationCard({
     >
       <div className="mb-[clamp(0.75rem,2vw,1.25rem)] flex items-center gap-[clamp(0.5rem,1vw,0.75rem)]">
         <HiMapPin
-          className="text-[clamp(1.25rem,2.4vw,1.75rem)] text-sky-400"
+          className="text-[clamp(1.25rem,2.4vw,1.75rem)] text-[#66CC00]"
           aria-hidden="true"
         />
         <h2
@@ -40,7 +40,7 @@ export function LocationCard({
         </h2>
       </div>
 
-      <div className="overflow-hidden rounded-[clamp(1.5rem,3vw,2rem)] border border-white/10 bg-white/[0.06] shadow-[0_18px_50px_rgba(0,0,0,0.28)] backdrop-blur-xl">
+      <div className="overflow-hidden rounded-[clamp(1.5rem,3vw,2rem)] border border-[#183323] bg-[#0D1C13] shadow-[0_18px_50px_rgba(0,0,0,0.28)] backdrop-blur-xl">
         <iframe
           title={`Mapa de ${dealerName}`}
           src={mapEmbedUrl}
@@ -61,7 +61,7 @@ export function LocationCard({
             href={mapsUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="mt-[clamp(1rem,2vw,1.5rem)] flex min-h-[clamp(3rem,5.5vw,3.75rem)] w-full items-center justify-center gap-2 rounded-[clamp(0.75rem,1.5vw,1rem)] bg-sky-500 px-4 text-[clamp(0.875rem,1.35vw,1rem)] font-bold text-slate-950 transition duration-300 hover:bg-sky-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-300"
+            className="mt-[clamp(1rem,2vw,1.5rem)] flex min-h-[clamp(3rem,5.5vw,3.75rem)] w-full items-center justify-center gap-2 rounded-[clamp(0.75rem,1.5vw,1rem)] bg-[#66CC00] px-4 text-[clamp(0.875rem,1.35vw,1rem)] font-bold text-[#000000] transition duration-300 hover:bg-[#52B700] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#52B700]"
           >
             {buttonLabel}
             <HiArrowTopRightOnSquare

@@ -54,7 +54,7 @@ export function ShareButton({
       <button
         type="button"
         onClick={handleShare}
-        className="inline-flex min-h-[clamp(3rem,5.5vw,3.75rem)] max-w-full items-center justify-center gap-[clamp(0.5rem,1vw,0.75rem)] rounded-full border border-sky-400/40 bg-sky-400/10 px-[clamp(1rem,3vw,2rem)] text-center text-[clamp(0.8rem,1.35vw,1rem)] font-semibold leading-5 text-sky-300 backdrop-blur-md transition duration-300 hover:border-sky-300 hover:bg-sky-400 hover:text-slate-950 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-300"
+        className="inline-flex min-h-[clamp(3rem,5.5vw,3.75rem)] max-w-full items-center justify-center gap-[clamp(0.5rem,1vw,0.75rem)] rounded-full border border-[#66CC00]/40 bg-[#66CC00]/10 px-[clamp(1rem,3vw,2rem)] text-center text-[clamp(0.8rem,1.35vw,1rem)] font-semibold leading-5 text-[#66CC00] backdrop-blur-md transition duration-300 hover:border-[#52B700] hover:bg-[#66CC00] hover:text-[#000000] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#52B700]"
       >
         {feedback ? (
           <HiOutlineCheckCircle
