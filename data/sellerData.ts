@@ -41,7 +41,7 @@ export type SellerData = {
 export const sellerData: SellerData = {
   name: "Yan Mota",
   role: "Consultor de vendas",
-  photo: "/yanperfil.png",
+  photo: "/yanperfil.jpeg",
   motorcycleImage: "/images/kawasakimoto.png",
   slogan: "Sua próxima aventura começa aqui.",
   whatsapp:
